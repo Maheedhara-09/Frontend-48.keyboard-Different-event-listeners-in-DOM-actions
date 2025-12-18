@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1e1e1e;
+    font-family: 'Arial', sans-serif;
+}
+
+.keyboard {
+    display: flex;
+    gap: 6px;
+}
+
+.key {
+    width: 60px;
+    height: 220px;
+    border-radius: 12px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 12px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s, box-shadow 0.2s, background 0.2s;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    color: #000;
+    font-size: 18px;
+}
+
+/* Press effect */
+.key:active {
+    transform: translateY(3px);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f0f0f0;
+}
+
+/* Hover effect */
+.key:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background-color: #fafafa;
+}
